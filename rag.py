@@ -36,7 +36,11 @@ def retrieve(col, question: str, k: int = 3) -> list[str]:
 
 
 def answer(question: str, passages: list[str]) -> str:
-    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+        key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        import streamlit as st
+        key = st.secrets["GEMINI_API_KEY"]
+    client = genai.Client(api_key=key)
     context = "\n\n".join(f"[{i + 1}] {p}" for i, p in enumerate(passages))
     prompt = (
         "Answer the question using ONLY the passages below. "
