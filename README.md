@@ -11,4 +11,4 @@ Upload a PDF and ask questions. Answers are generated from retrieved passages an
     export GEMINI_API_KEY=your_key
     streamlit run app.py
 
-**Live demo:** (add link)
+**Live demo:** https://rag-pdf-assistant-kfzjv5yyipbrpwvwpzgtg2.streamlit.app
