@@ -36,7 +36,7 @@ def retrieve(col, question: str, k: int = 3) -> list[str]:
 
 
 def answer(question: str, passages: list[str]) -> str:
-        key = os.environ.get("GEMINI_API_KEY")
+    key = os.environ.get("GEMINI_API_KEY")
     if not key:
         import streamlit as st
         key = st.secrets["GEMINI_API_KEY"]
