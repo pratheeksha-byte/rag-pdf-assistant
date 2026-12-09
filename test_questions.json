@@ -1,0 +1,82 @@
+[
+  {
+    "question": "How many days of paid annual leave does an employee get?",
+    "keyword": "18 days"
+  },
+  {
+    "question": "How many sick leave days are given?",
+    "keyword": "10 days"
+  },
+  {
+    "question": "How many unused leave days can be carried forward?",
+    "keyword": "up to 5 days"
+  },
+  {
+    "question": "How long is the probation period?",
+    "keyword": "3 months"
+  },
+  {
+    "question": "What is the notice period for resignation?",
+    "keyword": "60 days"
+  },
+  {
+    "question": "On which days can employees work from home?",
+    "keyword": "Wednesdays and Fridays"
+  },
+  {
+    "question": "How often are laptops refreshed?",
+    "keyword": "every 3 years"
+  },
+  {
+    "question": "What is the health insurance coverage amount?",
+    "keyword": "5,00,000"
+  },
+  {
+    "question": "What is the yearly learning budget?",
+    "keyword": "20,000"
+  },
+  {
+    "question": "How much is the referral bonus?",
+    "keyword": "15,000"
+  },
+  {
+    "question": "Within how many days must expense claims be submitted?",
+    "keyword": "within 30 days"
+  },
+  {
+    "question": "What is the daily meal allowance during travel?",
+    "keyword": "500 per day"
+  },
+  {
+    "question": "What is the IT helpdesk email address?",
+    "keyword": "helpdesk@brightpath.example"
+  },
+  {
+    "question": "In which months are performance reviews held?",
+    "keyword": "April and October"
+  },
+  {
+    "question": "How quickly does the Ethics Committee respond?",
+    "keyword": "7 working days"
+  },
+  {
+    "question": "How long is maternity leave?",
+    "keyword": "26 weeks"
+  },
+  {
+    "question": "How long is paternity leave?",
+    "keyword": "2 weeks"
+  },
+  {
+    "question": "How often must passwords be changed?",
+    "keyword": "90 days"
+  },
+  {
+    "question": "Where is the head office located?",
+    "keyword": "Hinjewadi"
+  },
+  {
+    "question": "When was the company founded?",
+    "keyword": "2019"
+  }
+]
