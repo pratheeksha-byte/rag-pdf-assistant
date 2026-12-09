@@ -12,3 +12,4 @@ Upload a PDF and ask questions. Answers are generated from retrieved passages an
     streamlit run app.py
 
 **Live demo:** https://rag-pdf-assistant-kfzjv5yyipbrpwvwpzgtg2.streamlit.app
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/494a8e35-7c9f-4288-834b-2374305baded" />
